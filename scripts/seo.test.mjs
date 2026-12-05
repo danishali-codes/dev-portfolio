@@ -9,7 +9,7 @@ const tree = {
       type: 'dir',
       name: 'projects',
       children: [
-        { type: 'dir', name: 'fuloos', path: '/projects/fuloos', meta: { name: 'Fuloos' } },
+        { type: 'dir', name: 'qadr', path: '/projects/qadr', meta: { name: 'Qadr' } },
         {
           type: 'dir',
           name: 'university',
@@ -43,7 +43,7 @@ describe('sitemap', () => {
       'https://danishali.dev/now',
       'https://danishali.dev/uses',
       'https://danishali.dev/resume',
-      'https://danishali.dev/projects/fuloos',
+      'https://danishali.dev/projects/qadr',
       'https://danishali.dev/projects/university',
       'https://danishali.dev/projects/university/ledger',
     ])

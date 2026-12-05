@@ -5,7 +5,7 @@ const index = buildIndex([{ name: 'ls', desc: 'list a folder' }, { name: 'neofet
 
 describe('spotlight search', () => {
   it('finds projects by name, nested ones too', () => {
-    expect(search(index, 'fuloos')[0]).toMatchObject({ kind: 'project', label: 'Fuloos' })
+    expect(search(index, 'qadr')[0]).toMatchObject({ kind: 'project', label: 'Qadr' })
     expect(search(index, 'ledger').some((i) => i.kind === 'project')).toBe(true)
   })
 

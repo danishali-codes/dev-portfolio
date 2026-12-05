@@ -146,7 +146,7 @@ ask:
   danish: Danish
   thinking: Thinking…
   question: Question
-  placeholder: What is Fuloos?
+  placeholder: What is Qadr?
   ask: Ask
   # Under each answer; {model} is the Gemini model that wrote it.
   model: 'answered by {model}'

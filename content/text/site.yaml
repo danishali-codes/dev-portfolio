@@ -8,7 +8,7 @@ home-title: Danish Ali · Dev portfolio
 not-found: Not found
 
 # The site-wide description, used for the desktop and most windows.
-description: "Danish Ali's projects: Fuloos, Lockout and more, presented as a tiny operating system."
+description: "Danish Ali's projects: Qadr, Lockout, Sabr and more, presented as a tiny operating system."
 # Used once a window is open that has no description of its own.
 window-description: Danish Ali, a developer in Dubai building apps, games and tools for his homelab.
 
@@ -40,7 +40,7 @@ pages:
     description: Vite, React, TypeScript, Tailwind, PocketBase and Vercel, plus an NVIDIA RTX 4070 Ti for local training.
   resume:
     title: Resume
-    description: Danish Ali, a developer in Dubai. Fuloos, Lockout and Ledger, plus how to get in touch.
+    description: Danish Ali, a developer in Dubai. Qadr, Lockout, Sabr and Ledger, plus how to get in touch.
   # For windows like Stats or Guestbook that have no description of their own.
   app-description: '{page} on Danish Ali’s interactive portfolio.'
   not-found-body: Nothing lives at this address. [Go to the desktop](/) or see [selected work](/projects).

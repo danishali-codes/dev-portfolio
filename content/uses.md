@@ -8,8 +8,8 @@ React, TypeScript and Vite, with Zustand for the windows. Deployed on Vercel.
 
 ## Apps
 
-Fuloos and Lockout are React and TypeScript on Vite. Lockout also uses Tailwind,
-Radix UI and Framer Motion. Both keep their data in PocketBase, and Fuloos is
+Qadr and Lockout are React and TypeScript on Vite. Lockout also uses Tailwind,
+Radix UI and Framer Motion. Both keep their data in PocketBase, and Qadr is
 deployed on Vercel.
 
 ## Models

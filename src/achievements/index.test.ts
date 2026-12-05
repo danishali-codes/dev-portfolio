@@ -38,12 +38,12 @@ describe('achievements', () => {
   })
 
   it('unlocks reader after reading three distinct READMEs or about.md', () => {
-    markRead('/projects/fuloos/notes.md')
+    markRead('/projects/qadr/notes.md')
     expect(isFound('reader')).toBe(false)
 
     markRead('/about.md')
-    markRead('/projects/fuloos/README.md')
-    markRead('/projects/fuloos/README.md')
+    markRead('/projects/qadr/README.md')
+    markRead('/projects/qadr/README.md')
     expect(isFound('reader')).toBe(false)
 
     markRead('/projects/lockout/README.md')
