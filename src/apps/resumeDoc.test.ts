@@ -20,10 +20,10 @@ describe('resume route', () => {
 
 describe('resume markdown', () => {
   it('keeps projects and hides TODO comments', () => {
-    const blocks = resumeBlocks(`Hello **there**.\n\n## Projects\n\n- **Fuloos** [site](https://fuloos.danishali.dev)\n\n<!-- TODO: Danish — jobs -->\n`)
+    const blocks = resumeBlocks(`Hello **there**.\n\n## Projects\n\n- **Qadr** [site](https://qadr.danishali.dev)\n\n<!-- TODO: Danish — jobs -->\n`)
     expect(blocks.map((b) => b.type)).toEqual(['p', 'h', 'ul'])
     expect(blocks[0]).toMatchObject({ html: 'Hello <strong>there</strong>.' })
-    expect(blocks[2]).toMatchObject({ items: ['<strong>Fuloos</strong> <a href="https://fuloos.danishali.dev">site</a>'] })
+    expect(blocks[2]).toMatchObject({ items: ['<strong>Qadr</strong> <a href="https://qadr.danishali.dev">site</a>'] })
     expect(JSON.stringify(blocks)).not.toContain('TODO')
   })
 })

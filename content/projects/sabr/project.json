@@ -1,6 +1,6 @@
 {
   "name": "Sabr",
-  "tagline": "A medicine reminder for Android that remembers what you took",
+  "tagline": "A medicine reminder and health tracker for Android",
   "year": 2026,
   "stack": [
     "TypeScript",
@@ -9,10 +9,10 @@
     "SQLite"
   ],
   "status": "live",
-  "color": "#B7A3F0",
+  "color": "#8FD3C1",
   "order": 3,
   "repo": "danishali-codes/sabr-med-tracker",
-  "media": "docs/screenshots/latest",
+  "media": "website/public/shots/0.22.0",
   "aliases": [
     "sabr-med-tracker",
     "med-tracker"

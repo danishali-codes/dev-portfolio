@@ -34,7 +34,7 @@ export function getNode(path: string): FsNode | undefined {
   return node
 }
 
-/** Shows paths the way a shell prompt would: /projects/fuloos -> ~/projects/fuloos */
+/** Shows paths the way a shell prompt would: /projects/qadr -> ~/projects/qadr */
 export function displayPath(path: string): string {
   return path === '/' ? '~' : `~${path}`
 }
@@ -55,7 +55,7 @@ export function allProjects(dir: DirNode | undefined = getNode(PROJECTS_DIR) as 
     .flatMap((c) => [...(c.meta ? [c] : []), ...allProjects(c)])
 }
 
-/** Find a project by folder name or display name, e.g. "fuloos", "Fuloos" or "ledger". */
+/** Find a project by folder name or display name, e.g. "qadr", "Qadr" or "ledger". */
 export function findProject(name: string): DirNode | undefined {
   const q = name.toLowerCase()
   return allProjects().find(

@@ -48,10 +48,10 @@ describe('site text', () => {
   })
 
   it('puts a segment where a placeholder asks for one, and fills commands', () => {
-    expect(rich('_opening_ {thing}', undefined, { thing: { t: 'fuloos/', cls: 'dir', open: '/projects/fuloos' } })).toEqual([
+    expect(rich('_opening_ {thing}', undefined, { thing: { t: 'qadr/', cls: 'dir', open: '/projects/qadr' } })).toEqual([
       { t: 'opening', cls: 'dim' },
       { t: ' ' },
-      { t: 'fuloos/', cls: 'dir', open: '/projects/fuloos' },
+      { t: 'qadr/', cls: 'dir', open: '/projects/qadr' },
     ])
     expect(rich('`skin {name}`', undefined, { name: 'amber' })).toEqual([{ t: 'skin amber', cls: 'accent', run: 'skin amber' }])
   })
