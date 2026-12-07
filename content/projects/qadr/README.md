@@ -6,7 +6,7 @@ salary went. It used to be called Fuloos.
 
 It's an Android app with a web workspace next to it. The phone reads bank
 messages as they arrive, and the web is where I look at the bigger picture.
-Try it at [fuloos.danishali.dev](https://fuloos.danishali.dev): "Explore the
+Try it at [qadr.danishali.dev](https://qadr.danishali.dev): "Explore the
 demo" opens a sample workspace that runs entirely in your browser and is thrown
 away when you leave. The APK is on the GitHub releases page.
 
