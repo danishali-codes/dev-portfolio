@@ -6,8 +6,11 @@ medicines, some twice a day, one only on Fridays and one every other week, is
 not. Sabr knows the schedule, asks "did you take it?" and remembers the answer.
 
 It began as a replacement for Samsung Health's Medications feature, which
-isn't available in the UAE. It's free and open source (GPL-3.0). The APK is on
-sabr.danishali.dev and the GitHub releases page.
+isn't available in the UAE. It's free and open source (GPL-3.0), and it now
+lives under [Silsila Labs](https://silsilalabs.com), the small app studio I set
+up for Sabr and Qadr. The APK is on
+[sabr.silsilalabs.com](https://sabr.silsilalabs.com) and the GitHub releases
+page.
 
 ## What it does
 

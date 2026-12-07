@@ -7,12 +7,12 @@
     "React",
     "Capacitor",
     "Kotlin",
-    "PocketBase"
+    "Supabase"
   ],
   "status": "live",
   "color": "#C3A0CE",
   "order": 1,
-  "repo": "danishali-codes/qadr-budget-tracker",
+  "repo": "silsilalabs/qadr-budget-tracker",
   "aliases": [
     "fuloos",
     "qadr-budget-tracker"

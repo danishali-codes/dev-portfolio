@@ -69,7 +69,7 @@ function openLinkedIn(html) {
   return html.replaceAll('<a href="' + href + '">', '<a href="' + href + '" target="_blank" rel="noopener noreferrer">')
 }
 // Same new-tab treatment for the live sites named in the project write-ups.
-const LIVE_SITES = ['https://qadr.danishali.dev', 'https://jeopardy.danishali.dev', 'https://ledger.danishali.dev']
+const LIVE_SITES = ['https://qadr.silsilalabs.com', 'https://sabr.silsilalabs.com', 'https://silsilalabs.com', 'https://jeopardy.danishali.dev', 'https://ledger.danishali.dev']
 function openLiveSites(html) {
   return LIVE_SITES.reduce((out, href) => out.replaceAll('<a href="' + href + '">', '<a href="' + href + '" target="_blank" rel="noopener noreferrer">'), html)
 }

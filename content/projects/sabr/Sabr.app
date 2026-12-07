@@ -1,1 +1,1 @@
-{ "title": "Sabr", "url": "https://sabr.danishali.dev" }
+{ "title": "Sabr", "url": "https://sabr.silsilalabs.com" }

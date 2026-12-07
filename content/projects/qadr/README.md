@@ -2,11 +2,13 @@
 
 Qadr is the budgeting app I wanted and couldn't find: one that understands UAE
 bank SMS and statements, and doesn't need a paid AI service to tell me where my
-salary went. It used to be called Fuloos.
+salary went. It used to be called Fuloos, and it now lives under
+[Silsila Labs](https://silsilalabs.com), the small app studio I set up for Qadr
+and Sabr.
 
 It's an Android app with a web workspace next to it. The phone reads bank
 messages as they arrive, and the web is where I look at the bigger picture.
-Try it at [qadr.danishali.dev](https://qadr.danishali.dev): "Explore the
+Try it at [qadr.silsilalabs.com](https://qadr.silsilalabs.com): "Explore the
 demo" opens a sample workspace that runs entirely in your browser and is thrown
 away when you leave. The APK is on the GitHub releases page.
 
@@ -41,12 +43,11 @@ away when you leave. The APK is on the GitHub releases page.
 
 - React and TypeScript on Vite. The web app is on Vercel, and the Android app
   wraps the same code with Capacitor plus native Kotlin for SMS capture.
-- PocketBase (at pb.danishali.dev) for sign-in and storage. Every collection
-  is owner-only, and SQLite triggers stop one user's records pointing at
-  another's.
+- Supabase for sign-in (email, Google and two-factor codes) and storage, with
+  row level security so every record is visible to its owner only.
 - Amounts are stored as whole numbers, never floating point.
 - Tests cover the money maths, transfers, recurring schedules, matching,
-  forecasts, SMS parsing and the database triggers, with Playwright checks for
+  forecasts, SMS parsing and the database rules, with Playwright checks for
   the web and phone layouts.
 
 ## What's next
