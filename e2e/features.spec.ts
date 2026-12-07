@@ -22,7 +22,7 @@ test.describe('desktop extras', () => {
   })
 
   test('media folders open as a gallery with a slideshow', async ({ page }) => {
-    const { noErrors } = await boot(page, '/files/projects/fuloos/media')
+    const { noErrors } = await boot(page, '/files/projects/qadr/media')
     const win = page.locator('.win.active')
     await expect(win.locator('.gallery img').first()).toBeVisible()
     await win.getByRole('button', { name: 'Show as icons' }).click()
@@ -41,7 +41,7 @@ test.describe('desktop extras', () => {
     await page.locator('.tb-clock').click()
     const cal = page.getByRole('dialog', { name: 'Calendar' })
     await expect(cal).toBeVisible()
-    await expect(cal.locator('.cal-timeline')).toContainText('Fuloos')
+    await expect(cal.locator('.cal-timeline')).toContainText('Qadr')
     await cal.locator('.cal-timeline').getByRole('button', { name: /Game Dev Loop/ }).click()
     await expect(cal).toHaveCount(0)
     await expect(page.locator('.win.active')).toContainText('Game Dev Loop')

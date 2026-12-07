@@ -1,0 +1,20 @@
+{
+  "name": "Qadr",
+  "tagline": "A budget tracker for Android and the web that reads UAE bank SMS",
+  "year": 2026,
+  "stack": [
+    "TypeScript",
+    "React",
+    "Capacitor",
+    "Kotlin",
+    "PocketBase"
+  ],
+  "status": "live",
+  "color": "#C3A0CE",
+  "order": 1,
+  "repo": "danishali-codes/qadr-budget-tracker",
+  "aliases": [
+    "fuloos",
+    "qadr-budget-tracker"
+  ]
+}

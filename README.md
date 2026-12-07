@@ -4,7 +4,7 @@ The source for [danishali.dev](https://danishali.dev): my projects presented as 
 tiny operating system.
 
 - **Terminal mode.** Open the Terminal icon from the desktop. Type
-  `help`, `projects`, `open fuloos` or `play lockout`. Anything underlined is
+  `help`, `projects`, `open qadr` or `play lockout`. Anything underlined is
   clickable if you'd rather not type.
 - **Desktop mode.** The site opens with a Welcome window and Selected work, About and Contact shortcuts,
   with a taskbar along the bottom (start menu, project search, open windows and
@@ -30,10 +30,10 @@ npm run lint
 Projects are added by hand. Each one is a folder in `content/projects/`:
 
 ```
-content/projects/fuloos/
+content/projects/qadr/
   project.json   required: name, tagline, year, stack, status, color, order
   README.md      the write-up shown in the reading window
-  Fuloos.app     optional: { "title": "Fuloos", "url": "https://fuloos.danishali.dev" }, runs live in a window
+  Sabr.app       optional: { "title": "Sabr", "url": "https://sabr.danishali.dev" }, runs live in a window (the site must allow framing by danishali.dev)
   github.link    optional: a file whose only content is a URL, opens in a new tab
   media/         optional: png/jpg/webp/gif open in an image viewer, mp4/webm in a video player
 ```
@@ -45,7 +45,7 @@ name (`run ledger`).
 
 ### Screenshots and videos from a project's own repo
 
-Add `"repo": "danishali-codes/fuloos"` to `project.json` and the build lists that
+Add `"repo": "danishali-codes/qadr-budget-tracker"` to `project.json` and the build lists that
 repo's `portfolio/` folder (or the folder named by `"media"`) and adds it to the
 project as `media/`. The files load straight from GitHub, so pushing a new
 screenshot to the project's repo and redeploying this site is enough. `demo.mp4`
@@ -60,14 +60,14 @@ University projects keep their media in this repo instead, under each project's
 
 ```json
 {
-  "name": "Fuloos",
+  "name": "Qadr",
   "tagline": "An app for keeping track of money",
   "year": 2026,
   "stack": ["TypeScript", "React"],
   "status": "live",
   "color": "#2f9e6b",
   "order": 1,
-  "repo": "danishali-codes/fuloos"
+  "repo": "danishali-codes/qadr-budget-tracker"
 }
 ```
 

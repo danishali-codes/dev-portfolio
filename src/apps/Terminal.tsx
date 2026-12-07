@@ -13,7 +13,7 @@ const Matrix = lazy(() => import('../terminal/Matrix'))
 
 const KONAMI = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a']
 
-const SHORTCUTS = ['help', 'projects', 'ls', 'cd ..', 'open fuloos', 'play lockout', 'games', 'neofetch', 'snake', 'exit']
+const SHORTCUTS = ['help', 'projects', 'ls', 'cd ..', 'open qadr', 'play lockout', 'games', 'neofetch', 'snake', 'exit']
 
 export default function Terminal({ onExit, showShortcuts = false }: { onExit: () => void; showShortcuts?: boolean }) {
   const { lines, cwd, history, handler, program, skin, queued, push, clear, setCwd, addHistory, capture, launch, queue } = useTerm()
