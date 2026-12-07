@@ -11,9 +11,10 @@
   "status": "live",
   "color": "#8FD3C1",
   "order": 3,
-  "repo": "danishali-codes/sabr-med-tracker",
+  "repo": "silsilalabs/sabr-health-tracker",
   "media": "website/public/shots/0.22.0",
   "aliases": [
+    "sabr-health-tracker",
     "sabr-med-tracker",
     "med-tracker"
   ]

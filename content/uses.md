@@ -9,8 +9,8 @@ React, TypeScript and Vite, with Zustand for the windows. Deployed on Vercel.
 ## Apps
 
 Qadr and Lockout are React and TypeScript on Vite. Lockout also uses Tailwind,
-Radix UI and Framer Motion. Both keep their data in PocketBase, and Qadr is
-deployed on Vercel.
+Radix UI and Framer Motion. Lockout keeps its data in PocketBase, Qadr uses
+Supabase, and Qadr is deployed on Vercel.
 
 ## Models
 

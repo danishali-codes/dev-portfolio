@@ -10,7 +10,7 @@ import { clearSlideshow, peekSlideshow, SLIDE_MS } from './slideshow'
 marked.use({ gfm: true })
 
 /** Live sites named in the project write-ups. Markdown links have no target of their own. */
-const LIVE_SITES = ['https://qadr.danishali.dev', 'https://jeopardy.danishali.dev', 'https://ledger.danishali.dev']
+const LIVE_SITES = ['https://qadr.silsilalabs.com', 'https://sabr.silsilalabs.com', 'https://silsilalabs.com', 'https://jeopardy.danishali.dev', 'https://ledger.danishali.dev']
 
 function openInNewTab(html: string, href: string) {
   return html.split(`<a href="${href}">`).join(`<a href="${href}" target="_blank" rel="noopener noreferrer">`)
