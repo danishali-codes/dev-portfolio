@@ -24,7 +24,7 @@ describe('calendar', () => {
     const years = timeline()
     expect(years[0][0]).toBeGreaterThan(years[years.length - 1][0])
     const names = years.flatMap(([, l]) => l.map((p) => p.name))
-    expect(names).toContain('Qadr')
+    expect(names).toContain('Sifr')
     expect(names).not.toContain('Games')
   })
 })

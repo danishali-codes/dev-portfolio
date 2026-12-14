@@ -1,5 +1,5 @@
 {
-  "name": "Qadr",
+  "name": "Sifr",
   "tagline": "A budget tracker for Android and the web that reads UAE bank SMS",
   "year": 2026,
   "stack": [
@@ -13,7 +13,9 @@
   "color": "#C3A0CE",
   "order": 1,
   "repo": "silsilalabs/qadr-budget-tracker",
+  "media": "store/out/screenshots/phone",
   "aliases": [
+    "qadr",
     "fuloos",
     "qadr-budget-tracker"
   ]

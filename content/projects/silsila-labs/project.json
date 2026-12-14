@@ -1,0 +1,17 @@
+{
+  "name": "Silsila Labs",
+  "tagline": "My small app studio: Sifr, Sabr and Khabar on one shared design system",
+  "year": 2026,
+  "stack": [
+    "HTML",
+    "CSS",
+    "Design tokens"
+  ],
+  "status": "live",
+  "color": "#E8B44C",
+  "order": 4,
+  "aliases": [
+    "silsila",
+    "silsilalabs"
+  ]
+}

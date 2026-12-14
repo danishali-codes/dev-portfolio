@@ -4,7 +4,7 @@ The source for [danishali.dev](https://danishali.dev): my projects presented as 
 tiny operating system.
 
 - **Terminal mode.** Open the Terminal icon from the desktop. Type
-  `help`, `projects`, `open qadr` or `play lockout`. Anything underlined is
+  `help`, `projects`, `open sifr` or `play lockout`. Anything underlined is
   clickable if you'd rather not type.
 - **Desktop mode.** The site opens with a Welcome window and Selected work, About and Contact shortcuts,
   with a taskbar along the bottom (start menu, project search, open windows and

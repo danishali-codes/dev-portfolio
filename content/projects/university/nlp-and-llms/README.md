@@ -5,4 +5,5 @@ large language models to work safely.
 
 - **Ledger**: categorises the SMS alerts UAE banks send after every card payment
   and answers plain-English questions about spending with guarded text-to-SQL
-  (Assessment 2, NLP solution design).
+  (Assessment 2, NLP solution design). I've since written it up as a paper, now
+  under review at AICCoNS 2027.

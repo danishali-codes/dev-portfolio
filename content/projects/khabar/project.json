@@ -1,0 +1,19 @@
+{
+  "name": "Khabar",
+  "tagline": "A home page for the people who use my Jellyfin server: status, requests and what's new",
+  "year": 2026,
+  "stack": [
+    "TypeScript",
+    "React",
+    "Hono",
+    "SQLite",
+    "Docker"
+  ],
+  "status": "building",
+  "color": "#8FA8E8",
+  "order": 7,
+  "repo": "silsilalabs/khabar-media-tracker",
+  "aliases": [
+    "khabar-media-tracker"
+  ]
+}

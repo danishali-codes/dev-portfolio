@@ -8,9 +8,10 @@ React, TypeScript and Vite, with Zustand for the windows. Deployed on Vercel.
 
 ## Apps
 
-Qadr and Lockout are React and TypeScript on Vite. Lockout also uses Tailwind,
-Radix UI and Framer Motion. Lockout keeps its data in PocketBase, Qadr uses
-Supabase, and Qadr is deployed on Vercel.
+Sifr, Khabar and Lockout are React and TypeScript on Vite. Lockout also uses
+Tailwind, Radix UI and Framer Motion. Lockout keeps its data in PocketBase, Sifr
+uses Supabase and is deployed on Vercel, and Khabar has a small Hono server with
+SQLite. Sabr is React Native and Expo with SQLite on the phone.
 
 ## Models
 

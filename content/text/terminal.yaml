@@ -73,7 +73,7 @@ cat:
   binary: '_{name} is a {kind} file._ {open}'
 
 open:
-  what: 'open: what should I open? Try `open qadr`'
+  what: 'open: what should I open? Try `open sifr`'
   missing: "open: {path}: not found. Try `projects` to see what's here."
   opening: _opening_ {thing}
 

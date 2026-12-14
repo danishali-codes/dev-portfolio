@@ -37,3 +37,11 @@ read-only.
   the time, so 31% of brand-new merchants are filed automatically at 91% accuracy.
 - **Text-to-SQL:** Qwen2.5-1.5B-Instruct wrote correct SQL for 20 of 30 questions,
   and a guard keeps every query read-only.
+
+## Paper
+
+I wrote this work up as a paper with two co-authors: *Categorising UAE Bank SMS
+Expenses and Answering Spending Questions under Merchant Shift*. It was
+submitted in December 2026 to AICCoNS 2027, the Springer Third International
+Conference on Artificial Intelligence, Computation, Communication, and Network
+Security, and is under review.
