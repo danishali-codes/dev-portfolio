@@ -45,8 +45,8 @@ describe('terminal commands', () => {
     expect(getCwd()).toBe('/')
     expect(isFound('escape')).toBe(true)
 
-    execute('cd projects/qadr', ctx)
-    expect(getCwd()).toBe('/projects/qadr')
+    execute('cd projects/sifr', ctx)
+    expect(getCwd()).toBe('/projects/sifr')
 
     execute('cd missing-folder', ctx)
     expect(text()).toContain('no such folder')
@@ -70,14 +70,14 @@ describe('terminal commands', () => {
 
   it('completes commands and paths', () => {
     expect(complete('proje', '/')).toBe('projects ')
-    expect(complete('cd qa', '/projects')).toBe('cd qadr/')
+    expect(complete('cd sif', '/projects')).toBe('cd sifr/')
     expect(complete('cat abou', '/')).toBe('cat about.md ')
     expect(complete('zzz', '/')).toBe('zzz')
   })
 
   it('draws a tree, folding screenshot folders into a count', () => {
     const { ctx, text } = makeCtx('/projects')
-    execute('tree qadr', ctx)
+    execute('tree sifr', ctx)
     expect(text()).toContain('├── ')
     expect(text()).toContain('README.md')
     expect(text()).toMatch(/media\/ {2}\(\d+ screenshots and videos\)/)
@@ -89,7 +89,7 @@ describe('terminal commands', () => {
     const { ctx, text } = makeCtx('/')
     execute('grep pocketbase projects/lockout', ctx)
     expect(text()).toMatch(/projects\/lockout\/README\.md:\d+:/)
-    expect(text()).not.toContain('qadr/')
+    expect(text()).not.toContain('sifr/')
     const quiet = makeCtx('/')
     execute('grep zzqqxx', quiet.ctx)
     expect(quiet.text()).toContain('no matches')

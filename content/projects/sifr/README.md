@@ -1,10 +1,11 @@
-# Qadr
+# Sifr
 
-Qadr is the budgeting app I wanted and couldn't find: one that understands UAE
-bank SMS and statements, and doesn't need a paid AI service to tell me where my
-salary went. It used to be called Fuloos, and it now lives under
-[Silsila Labs](https://silsilalabs.com), the small app studio I set up for Qadr
-and Sabr.
+Sifr (صفر, "zero") is the budgeting app I wanted and couldn't find: one that
+understands UAE bank SMS and statements, and doesn't need a paid AI service to
+tell me where my salary went. It started out as Fuloos, was called Qadr for a
+while, and lives under [Silsila Labs](https://silsilalabs.com), the small app
+studio I set up for Sifr and Sabr. The name, logo and colours all come from one
+brand file, so the next rename is a one-line change.
 
 It's an Android app with a web workspace next to it. The phone reads bank
 messages as they arrive, and the web is where I look at the bigger picture.
@@ -29,15 +30,18 @@ away when you leave. The APK is on the GitHub releases page.
 - **Imports.** CSV and PDF statements with saved column mappings per bank,
   plus pasted SMS or email alerts. Anything that looks like a duplicate is held
   back for review.
-- **Recurring payments.** Qadr spots rent, bills and subscriptions in your
+- **Recurring payments.** Sifr spots rent, bills and subscriptions in your
   history, matches new transactions to them, and forecasts the next 30, 60 and
   90 days without touching your real balances.
 - **Planning.** Monthly budgets per category, savings goals, net worth, and
   reports with budget against actual over any date range.
 - **Arabic.** The whole app works in Arabic with a right-to-left layout, in
   light and dark.
-- **Sharing and alerts.** A household mode for shared money, and optional email
-  or push alerts for upcoming bills and budgets running out.
+- **Households.** A shared home workspace next to your personal one, with
+  shared budgets and categories, split expenses, and a month-end summary of who
+  paid and who owes whom.
+- **Alerts.** Optional email or push alerts for upcoming bills and budgets
+  running out.
 
 ## How it's built
 
