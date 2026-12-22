@@ -4,9 +4,10 @@ Khabar (خبر, "news") is a home page for the people who watch things on my hom
 Jellyfin server: one place to see whether the server is up, follow the shows and
 films they've asked for, find what's new, and get recommendations.
 
-It's the newest app under [Silsila Labs](https://silsilalabs.com) and the first
-one built for my homelab rather than for everyone. It's at the very start: the
-repository is set up, and the features below land one at a time.
+It's part of [Silsila Labs](https://silsilalabs.com), and the first app there
+built for my homelab rather than for everyone. It's still early: the app, the
+server and the hosting are in place, and the features below land one at a
+time.
 
 ## What it will do
 
@@ -21,12 +22,14 @@ repository is set up, and the features below land one at a time.
 
 ## How it's built
 
-- React and TypeScript on Vite, using the shared Silsila Labs design tokens so
-  it looks like a sibling of Sifr and Sabr.
-- A small Hono server on Node serves the app and its API. It's the only part
-  that talks to Jellyfin, Jellyseerr and Uptime Kuma, so API keys and internal
-  addresses never reach the browser.
+- React and TypeScript on Vite, built from the shared `@silsilalabs/ui`
+  components with Khabar's own theme, so it looks like a sibling of Sifr, Zewar
+  and Sabr.
+- The site is on Vercel, and a small Hono server on Node runs the API on the
+  homelab. It's the only part that talks to Jellyfin, Jellyseerr and Uptime
+  Kuma, so API keys and internal addresses never reach the browser.
 - SQLite through Node's built-in `node:sqlite` for Khabar's own data: sessions,
   announcements and settings.
-- It's packaged for Docker on the homelab and reached through a Cloudflare
-  tunnel, with a health check that CI tests on every change.
+- The server is published as a Docker image for amd64 and arm64 on every
+  change, and the homelab pulls it and serves it through a Cloudflare tunnel.
+  CI builds the image and checks its health endpoint first.

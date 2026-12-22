@@ -26,8 +26,9 @@ In progress.
 
 ## Selected projects
 
-- **Sifr** (formerly Qadr) is a budget tracker for Android and the web that reads UAE bank SMS, suggests categories and spots recurring payments. Published under [Silsila Labs](https://silsilalabs.com), my small app studio. [Open Sifr](https://qadr.silsilalabs.com)
+- **Sifr** (formerly Qadr) is a budget tracker for Android and the web that reads UAE bank SMS, suggests categories and spots recurring payments. Published under [Silsila Labs](https://silsilalabs.com), my small app studio. [Open Sifr](https://sifr.silsilalabs.com)
 - **Lockout** is a quiz night game with a TV board and phone buzzers. [Open Lockout](https://jeopardy.danishali.dev)
+- **Zewar** keeps a record of gold, silver and jewellery, with live AED rates, gains against what was paid and a zakat estimate, and can feed Sifr's net worth. [Open Zewar](https://zewar.silsilalabs.com)
 - **Sabr** is a free, open-source medicine reminder and health tracker for Android that tracks doses, stock and health readings, with everything kept on the phone. [Open Sabr](https://sabr.silsilalabs.com)
 - **Ledger** categorises UAE bank SMS expenses and answers questions about them. [Open Ledger](https://ledger.danishali.dev)
 - **Game jam projects** include Game Dev Loop, Rolling in Dough and The Feed, built with Unity and C#.
