@@ -8,10 +8,12 @@ React, TypeScript and Vite, with Zustand for the windows. Deployed on Vercel.
 
 ## Apps
 
-Sifr, Khabar and Lockout are React and TypeScript on Vite. Lockout also uses
-Tailwind, Radix UI and Framer Motion. Lockout keeps its data in PocketBase, Sifr
-uses Supabase and is deployed on Vercel, and Khabar has a small Hono server with
-SQLite. Sabr is React Native and Expo with SQLite on the phone.
+Sifr, Zewar, Khabar and Lockout are React and TypeScript on Vite. The Silsila
+Labs apps share one component library, `@silsilalabs/ui`, built on React Aria.
+Lockout uses Tailwind, Radix UI and Framer Motion instead. Lockout keeps its
+data in PocketBase, Sifr and Zewar use Supabase and are deployed on Vercel, and
+Khabar has a small Hono server with SQLite. Sabr is React Native and Expo with
+SQLite on the phone.
 
 ## Models
 

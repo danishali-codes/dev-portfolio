@@ -8,7 +8,7 @@ not. Sabr knows the schedule, asks "did you take it?" and remembers the answer.
 It began as a replacement for Samsung Health's Medications feature, which
 isn't available in the UAE. It's free and open source (GPL-3.0), and it now
 lives under [Silsila Labs](https://silsilalabs.com), the small app studio I set
-up for Sabr and Sifr. The APK is on
+up for my apps. The APK is on
 [sabr.silsilalabs.com](https://sabr.silsilalabs.com) and the GitHub releases
 page.
 
@@ -62,7 +62,8 @@ the phone first, so the server can't read it.
 ## How it's built
 
 - React Native and Expo with Expo Router, written in TypeScript, plus a small
-  Java Wear OS tile.
+  Java Wear OS tile. Its colours and spacing come from the shared Silsila Labs
+  tokens, and its website is built from `@silsilalabs/ui`.
 - SQLite on the phone for medicines, doses, readings and history.
 - The schedule, streak, reminder and dose logic is plain TypeScript with unit
   tests, kept apart from the screens.
