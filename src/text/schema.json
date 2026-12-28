@@ -1536,6 +1536,151 @@
     "list": false,
     "vars": []
   },
+  "seasons.eid.hint": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.halloween.ghost": {
+    "list": false,
+    "vars": [
+      "name"
+    ]
+  },
+  "seasons.halloween.hint": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.halloween.pumpkin": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.heat.gust": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.menu.off": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.menu.on": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.april-fools": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.christmas": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.eid-al-adha": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.eid-al-fitr": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.halloween": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.new-year": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.ramadan": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.summer": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.names.winter": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.new-year.countdown": {
+    "list": false,
+    "vars": [
+      "left",
+      "year"
+    ]
+  },
+  "seasons.new-year.happy": {
+    "list": false,
+    "vars": [
+      "year"
+    ]
+  },
+  "seasons.new-year.hint": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.prank.gave-up": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.ramadan.hint": {
+    "list": false,
+    "vars": [
+      "day"
+    ]
+  },
+  "seasons.snowman.full": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.snowman.two": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.terminal.auto": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.terminal.desc": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.terminal.list": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.terminal.missing": {
+    "list": false,
+    "vars": [
+      "name"
+    ]
+  },
+  "seasons.terminal.none": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.terminal.not-built": {
+    "list": false,
+    "vars": [
+      "name"
+    ]
+  },
+  "seasons.terminal.now": {
+    "list": false,
+    "vars": [
+      "name"
+    ]
+  },
+  "seasons.terminal.off": {
+    "list": false,
+    "vars": []
+  },
+  "seasons.terminal.previewing": {
+    "list": false,
+    "vars": [
+      "name"
+    ]
+  },
   "server.ask.dont-know": {
     "list": false,
     "vars": []
