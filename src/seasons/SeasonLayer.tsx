@@ -7,20 +7,11 @@ import Lights from './Lights'
 import Prank from './Prank'
 import { newYear } from './newYear'
 import { useArrivalHint } from './hint'
+import { useToday } from './today'
 import { Snow } from './snow'
 import { currentEffects, getMode, useSeasonMode } from './store'
 
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-
-/** Re-check the calendar now and then, so a tab left open over midnight changes season. */
-function useToday() {
-  const [day, setDay] = useState(() => new Date().toDateString())
-  useEffect(() => {
-    const id = setInterval(() => setDay(new Date().toDateString()), 60_000)
-    return () => clearInterval(id)
-  }, [])
-  return day
-}
 
 function SnowCanvas() {
   const ref = useRef<HTMLCanvasElement>(null)

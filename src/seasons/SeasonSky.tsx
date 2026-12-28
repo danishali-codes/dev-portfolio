@@ -3,6 +3,7 @@ import { hijriDate } from './calendar'
 import { useArrivalHint } from './hint'
 import { moonPath } from './moon'
 import { useSeasonMode, currentEffects } from './store'
+import { useToday } from './today'
 
 function Moon({ day }: { day: number }) {
   const r = 30
@@ -42,6 +43,7 @@ function Lantern({ color }: { color: string }) {
  */
 export default function SeasonSky() {
   useSeasonMode()
+  useToday()
   const fx = currentEffects()
   const hint = useArrivalHint()
   if (!fx.has('lanterns')) return null

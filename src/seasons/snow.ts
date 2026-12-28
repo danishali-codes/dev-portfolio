@@ -21,6 +21,9 @@ const START_BALL = 7
 const INK = '#2a2622'
 
 /** What snow can settle on. Maximised windows reach the top of the screen, so they shed instead. */
+/** Things drawn above the snow: a press on these is theirs, even where snow lies underneath. */
+const ABOVE = '.taskbar, .ctx-menu, .start-menu, .calendar, .screensaver, .spotlight-scrim, [role="dialog"], [role="menu"], .season-note, .ghost'
+
 export const SURFACES = '.win:not([hidden]):not(.max), .taskbar, .desk-icon > :first-child, .now-note, .guest-note'
 
 interface Pile {
@@ -445,6 +448,7 @@ export class Snow {
 
   private down = (e: PointerEvent) => {
     if (e.button !== 0 || !e.isPrimary) return
+    if ((e.target as Element | null)?.closest?.(ABOVE)) return
     const x = e.clientX
     const y = e.clientY
     let b = this.ballAt(x, y)
@@ -480,6 +484,13 @@ export class Snow {
       return
     }
     if (e.pointerType !== 'mouse' || (e.target as Element | null)?.closest?.('.taskbar button, .win-buttons, input, textarea')) {
+      if (this.hover) {
+        this.hover = false
+        this.setCursor(null)
+      }
+      return
+    }
+    if ((e.target as Element | null)?.closest?.(ABOVE)) {
       if (this.hover) {
         this.hover = false
         this.setCursor(null)
