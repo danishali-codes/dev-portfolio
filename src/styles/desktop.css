@@ -1511,3 +1511,218 @@ button.tb-clock:hover {
   box-shadow: 0 0 0 3px var(--mint-soft);
 }
 @media (max-width: 1000px) { .tb-online { display: none; } }
+
+/* ---------- Seasonal effects ---------- */
+.season-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  /* Above the windows, under the taskbar, menus and screensaver. */
+  z-index: 99990;
+  pointer-events: none;
+}
+.snow-grab,
+.snow-grab * {
+  cursor: grab !important;
+}
+.snow-grabbing,
+.snow-grabbing * {
+  cursor: grabbing !important;
+  user-select: none;
+}
+.season-note {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--taskbar-h) + 30px);
+  transform: translateX(-50%);
+  z-index: 100001;
+  margin: 0;
+  padding: 8px 16px;
+  border: var(--stroke) solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+  font-size: 13px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.season-lights {
+  position: fixed;
+  left: 0;
+  bottom: calc(var(--taskbar-h) - 3px);
+  z-index: 100001;
+  pointer-events: none;
+  overflow: visible;
+}
+.season-lights .bulb-glass {
+  animation: bulb-blink 2.4s steps(1) infinite;
+  filter: drop-shadow(0 0 4px var(--bulb));
+}
+.season-lights .bulb-1 .bulb-glass {
+  animation-delay: -0.8s;
+}
+.season-lights .bulb-2 .bulb-glass {
+  animation-delay: -1.6s;
+}
+@keyframes bulb-blink {
+  0%,
+  66% {
+    opacity: 1;
+  }
+  67% {
+    opacity: 0.35;
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .season-lights .bulb-glass {
+    animation: none;
+  }
+}
+.tb-date.tb-countdown {
+  color: #ff4f00;
+  font-variant-numeric: tabular-nums;
+}
+.season-sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.season-moon {
+  position: absolute;
+  top: 54px;
+  left: 54%;
+  filter: drop-shadow(0 0 18px rgb(255 244 201 / 0.9));
+}
+.lantern {
+  position: absolute;
+  top: 0;
+  transform-origin: top center;
+  padding-top: var(--drop);
+  animation: lantern-sway 4.5s ease-in-out infinite alternate;
+  animation-delay: var(--sway-delay);
+}
+.lantern::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: calc(var(--drop) + 1px);
+  border-left: 1.5px solid var(--ink);
+}
+.lantern svg {
+  display: block;
+  filter: drop-shadow(0 4px 10px var(--glow));
+}
+.lantern-flame {
+  animation: flame 1.3s ease-in-out infinite alternate;
+  transform-origin: 0 31px;
+}
+@keyframes lantern-sway {
+  from {
+    transform: rotate(-4deg);
+  }
+  to {
+    transform: rotate(4deg);
+  }
+}
+@keyframes flame {
+  from {
+    transform: scale(0.85, 0.9);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1.05, 1.1);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lantern,
+  .lantern-flame {
+    animation: none;
+  }
+}
+.pumpkin {
+  position: absolute;
+  right: 120px;
+  bottom: 24px;
+  z-index: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.pumpkin svg {
+  display: block;
+  filter: drop-shadow(0 5px 0 rgb(42 38 34 / 0.25));
+}
+.pumpkin.lit .pumpkin-cut {
+  animation: candle 0.9s ease-in-out infinite alternate;
+}
+@keyframes candle {
+  from {
+    fill: #ffd45c;
+  }
+  to {
+    fill: #ffb321;
+  }
+}
+.ghost {
+  position: fixed;
+  z-index: 99992;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  animation: ghost-rise 14s ease-in forwards;
+}
+.ghost svg {
+  animation: ghost-bob 1.6s ease-in-out infinite alternate;
+}
+.ghost-name {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+@keyframes ghost-rise {
+  0% {
+    transform: translate(0, 10px) scale(0.3);
+    opacity: 0;
+  }
+  8% {
+    transform: translate(0, -40px) scale(1);
+    opacity: 1;
+  }
+  85% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(var(--drift), var(--rise)) scale(1);
+    opacity: 0;
+  }
+}
+@keyframes ghost-bob {
+  from {
+    transform: translateY(-3px) rotate(-4deg);
+  }
+  to {
+    transform: translateY(3px) rotate(4deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pumpkin.lit .pumpkin-cut,
+  .ghost svg {
+    animation: none;
+  }
+}

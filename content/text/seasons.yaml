@@ -1,0 +1,61 @@
+# Seasonal effects: snow in December and January, and the themes still to come.
+
+# Names people see in the terminal and the desktop menu.
+names:
+  christmas: Christmas
+  winter: Winter
+  summer: Dubai summer
+  halloween: Halloween
+  new-year: New Year
+  ramadan: Ramadan
+  eid-al-fitr: Eid al-Fitr
+  eid-al-adha: Eid al-Adha
+  april-fools: April Fools
+
+# Right-click on the desktop.
+menu:
+  off: Turn seasonal effects off
+  on: Turn seasonal effects on
+
+# The little note that pops up when you finish a snowman.
+snowman:
+  two: A snowman! Give it a third ball and it gets arms and a hat.
+  full: Snowman complete. Very dapper.
+
+# The `season` command in the terminal.
+terminal:
+  desc: preview or switch off the seasonal effects
+  now: 'season: today is {name}'
+  none: 'season: nothing seasonal today'
+  previewing: 'season: previewing {name}. `season auto` goes back to the calendar.'
+  off: 'season: effects are off. `season auto` turns them back on.'
+  auto: 'season: following the calendar again'
+  missing: 'season: no season called {name}'
+  not-built: '_{name} is on the list but not built yet, so there''s nothing to see._'
+  list: 'seasons: '
+
+# New Year's Eve and Day: the taskbar clock counts down, then says this.
+new-year:
+  countdown: '{left} to {year}'
+  happy: Happy {year}!
+  hint: Click the sky to set off a firework.
+
+# Ramadan and Eid.
+ramadan:
+  hint: Ramadan Kareem. Tonight is night {day}, and the moon on the wallpaper is the real one.
+eid:
+  hint: Eid Mubarak! Click anywhere on the desktop for confetti.
+
+# 1 April: the desktop icons dodge the mouse a few times each, then give up.
+prank:
+  gave-up: Fine, you caught one. Happy April Fools'! They'll behave now.
+
+# Dubai summer.
+heat:
+  gust: Sandstorm! Move the mouse around to wipe the screen clean.
+
+# October.
+halloween:
+  hint: Leave a window alone and the spiders move in. Click the pumpkin to carve it.
+  pumpkin: Pumpkin. Click to carve it.
+  ghost: '{name} is back from the trash. Click to see what it was.'

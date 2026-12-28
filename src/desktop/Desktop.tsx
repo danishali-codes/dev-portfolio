@@ -14,6 +14,9 @@ import Boot from './Boot'
 import GuestNotes from './GuestNotes'
 import Screensaver from './Screensaver'
 import Wallpaper from './Wallpaper'
+import SeasonLayer from '../seasons/SeasonLayer'
+import SeasonSky from '../seasons/SeasonSky'
+import { getMode, setMode, useSeasonMode } from '../seasons/store'
 import { SkyStar } from '../achievements/SkyStar'
 import Window from './Window'
 import Taskbar from './Taskbar'
@@ -31,6 +34,7 @@ export default function Desktop() {
   const closeMenu = useCallback(() => setMenu(null), [])
   const moved = useLayout((s) => Object.keys(s.offsets).length > 0)
   const resetIcons = useLayout((s) => s.reset)
+  const seasonOff = useSeasonMode() === 'off'
 
   useEffect(() => {
     fitAll()
@@ -63,6 +67,7 @@ export default function Desktop() {
     <div className="desktop">
       <DesktopNavigation />
       <Wallpaper />
+      <SeasonSky />
       <SkyStar />
       <main
         className="workspace"
@@ -133,6 +138,7 @@ export default function Desktop() {
             'sep',
             ...(hasWallpaperPicker() ? [{ label: t('desktop.menu.wallpaper'), run: openWallpaperPicker }] : []),
             { label: theme === 'dark' ? t('desktop.menu.to-light') : t('desktop.menu.to-dark'), run: () => setTheme(theme === 'dark' ? 'light' : 'dark') },
+            { label: seasonOff ? t('seasons.menu.on') : t('seasons.menu.off'), run: () => setMode(getMode() === 'off' ? 'auto' : 'off') },
             'sep',
             { label: t('desktop.menu.terminal'), run: openTerminal },
             { label: t('desktop.menu.stats'), run: openStats },
@@ -144,6 +150,7 @@ export default function Desktop() {
       <Taskbar windows={windows} />
       <Spotlight />
       <WindowSwitcher />
+      <SeasonLayer />
       <Screensaver />
       <Boot />
     </div>

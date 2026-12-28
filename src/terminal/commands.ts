@@ -6,6 +6,7 @@ import { openAsk, openGuestbook, openNode, openStats, openUpdates, openWallpaper
 import { setTheme } from '../shell/theme'
 import { contact, CV_PATH, localTime } from '../shell/contact'
 import { startScreensaver } from '../shell/screensaver'
+import { SEASON_COMMAND } from '../seasons/command'
 import { findWallpaper, getWallpaper, setWallpaper, WALLPAPERS } from '../shell/wallpaper'
 import { EGG_COMMANDS, HIDDEN_FILES } from './eggs'
 import { unlock } from '../achievements'
@@ -322,6 +323,7 @@ export const COMMANDS: Record<string, Command> = {
       if (!startScreensaver()) print(say('terminal.screensaver.phone', 'err'))
     },
   },
+  season: SEASON_COMMAND,
   ...UNIX_COMMANDS,
   echo: {
     desc: t('terminal.commands.echo'),

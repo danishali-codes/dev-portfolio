@@ -10,6 +10,8 @@ import { restart, shutdown } from '../achievements/effects'
 import { setResume } from '../shell/plain'
 import { useSound } from '../shell/sound'
 import { loadOnline } from '../shell/visit'
+import { newYear, timeLeft } from '../seasons/newYear'
+import { useSeasonMode } from '../seasons/store'
 
 const loadCalendar = () => import('./Calendar')
 const Calendar = lazy(loadCalendar)
@@ -20,6 +22,16 @@ function Clock() {
   const [now, setNow] = useState(() => new Date())
   const [cal, setCal] = useState(false)
   const close = useCallback(() => setCal(false), [])
+  const mode = useSeasonMode()
+  // New Year's Eve counts down, so it ticks every second.
+  const ny = newYear(now)
+  const fast = !!ny && ny.at > now.getTime()
+  useEffect(() => {
+    if (!fast) return
+    const t = setInterval(() => setNow(new Date()), 1000)
+    return () => clearInterval(t)
+  }, [fast])
+  useEffect(() => setNow(new Date()), [mode])
   useEffect(() => {
     const t = setInterval(() => setNow(new Date()), 15_000)
     const show = () => setCal(true)
@@ -34,7 +46,11 @@ function Clock() {
     }
   }, [])
   const time = now.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })
-  const date = now.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })
+  const date = ny
+    ? ny.at > now.getTime()
+      ? t('seasons.new-year.countdown', { left: timeLeft(ny.at - now.getTime()), year: ny.year })
+      : t('seasons.new-year.happy', { year: ny.year })
+    : now.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' })
   return (
     <>
       {cal && (
@@ -46,7 +62,7 @@ function Clock() {
         <time dateTime={now.toISOString()}>{time}</time>
         {/* Word break so the time and date stay separate in the accessible name. Flex whitespace is not drawn. */}
         {' '}
-        <span className="tb-date">{date}</span>
+        <span className={`tb-date${ny ? ' tb-countdown' : ''}`}>{date}</span>
       </button>
     </>
   )
