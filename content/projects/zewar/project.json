@@ -1,0 +1,20 @@
+{
+  "name": "Zewar",
+  "tagline": "A record of your gold and jewellery, weighed against what you paid",
+  "year": 2026,
+  "stack": [
+    "TypeScript",
+    "React",
+    "Supabase"
+  ],
+  "status": "live",
+  "color": "#A9C8E6",
+  "order": 4,
+  "repo": "silsilalabs/zewar-jewelery",
+  "aliases": [
+    "zewar-jewelery",
+    "zewar-jewellery",
+    "jewellery",
+    "gold"
+  ]
+}

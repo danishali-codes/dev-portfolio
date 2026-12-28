@@ -45,7 +45,7 @@ name (`run ledger`).
 
 ### Screenshots and videos from a project's own repo
 
-Add `"repo": "danishali-codes/qadr-budget-tracker"` to `project.json` and the build lists that
+Add `"repo": "silsilalabs/sifr-budget-tracker"` to `project.json` and the build lists that
 repo's `portfolio/` folder (or the folder named by `"media"`) and adds it to the
 project as `media/`. The files load straight from GitHub, so pushing a new
 screenshot to the project's repo and redeploying this site is enough. `demo.mp4`
@@ -67,7 +67,7 @@ University projects keep their media in this repo instead, under each project's
   "status": "live",
   "color": "#2f9e6b",
   "order": 1,
-  "repo": "danishali-codes/qadr-budget-tracker"
+  "repo": "silsilalabs/sifr-budget-tracker"
 }
 ```
 

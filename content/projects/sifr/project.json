@@ -12,11 +12,12 @@
   "status": "live",
   "color": "#C3A0CE",
   "order": 1,
-  "repo": "silsilalabs/qadr-budget-tracker",
+  "repo": "silsilalabs/sifr-budget-tracker",
   "media": "store/out/screenshots/phone",
   "aliases": [
     "qadr",
     "fuloos",
+    "sifr-budget-tracker",
     "qadr-budget-tracker"
   ]
 }
